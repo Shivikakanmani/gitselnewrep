@@ -1,0 +1,10 @@
+package gitegpack;
+
+public class Gitegcls {
+
+	public static void main(String[] args) {
+		System.out.println("hello");
+
+	}
+
+}
